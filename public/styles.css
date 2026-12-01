@@ -149,7 +149,9 @@ input {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  min-height: 0;
+  /* 工具多达 57 个时，侧栏靠整体滚动；这里必须禁止 flex 收缩，
+     否则面板会被压扁、内容溢出压到下一个面板上 */
+  flex: none;
 }
 
 .panel-head {

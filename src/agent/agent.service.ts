@@ -121,7 +121,7 @@ export class AgentService {
       {
         version: 'v2',
         runName: 'nova-agent',
-        tags: ['agent-demo', this.cfg.llm.model],
+        tags: ['agent-mcp-tools', this.cfg.llm.model],
         metadata: { threadId },
         configurable: { thread_id: threadId },
         recursionLimit: this.cfg.agent.recursionLimit,

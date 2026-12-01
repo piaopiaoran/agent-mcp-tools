@@ -1,7 +1,7 @@
 {
-  "name": "langgraph-single-agent-demo",
+  "name": "agent-mcp-tools",
   "version": "1.0.0",
-  "description": "基于 LangChain.js + LangGraph.js 的单 Agent 架构学习 Demo（NestJS）",
+  "description": "Agent MCP Tools — 基于 LangChain.js + LangGraph.js 的 Agent 工具集（NestJS）",
   "private": true,
   "license": "MIT",
   "scripts": {
