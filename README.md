@@ -1,4 +1,4 @@
-# Nova · LangChain + LangGraph 单 Agent 学习 Demo（NestJS）
+# Agent MCP Tools · LangChain + LangGraph Agent 工具集（NestJS）
 
 一个"能看懂"的单 Agent 工程：**1 个 LLM + 1 张 LangGraph 图 + 4 类工具（本地 / RAG / Skill / MCP）+ 1 个前端输入界面**。
 

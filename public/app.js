@@ -6,7 +6,7 @@
 const $ = (id) => document.getElementById(id);
 
 const state = {
-  threadId: localStorage.getItem('nova.threadId') || newThreadId(),
+  threadId: localStorage.getItem('agent-mcp-tools.threadId') || newThreadId(),
   streaming: false,
   config: null,
   toolNodes: new Map(), // runId -> DOM 节点
@@ -17,7 +17,7 @@ function newThreadId() {
     (crypto.randomUUID && crypto.randomUUID()) ||
     `t-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
   const safe = id.replace(/[^A-Za-z0-9_-]/g, '').slice(0, 64);
-  localStorage.setItem('nova.threadId', safe);
+  localStorage.setItem('agent-mcp-tools.threadId', safe);
   return safe;
 }
 
