@@ -120,7 +120,7 @@ export class AgentService {
       { messages: [new HumanMessage(message)] },
       {
         version: 'v2',
-        runName: 'nova-agent',
+        runName: 'agent-mcp-tools',
         tags: ['agent-mcp-tools', this.cfg.llm.model],
         metadata: { threadId },
         configurable: { thread_id: threadId },
